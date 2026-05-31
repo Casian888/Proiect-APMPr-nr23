@@ -1,0 +1,6 @@
+C:/Users/Lenovo/Desktop/LCD_Scrolling_v1/LCD_Scrolling_v1/build/Debug/CMakeFiles/LCD_Scrolling_v1.dir
+C:/Users/Lenovo/Desktop/LCD_Scrolling_v1/LCD_Scrolling_v1/build/Debug/CMakeFiles/edit_cache.dir
+C:/Users/Lenovo/Desktop/LCD_Scrolling_v1/LCD_Scrolling_v1/build/Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Lenovo/Desktop/LCD_Scrolling_v1/LCD_Scrolling_v1/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+C:/Users/Lenovo/Desktop/LCD_Scrolling_v1/LCD_Scrolling_v1/build/Debug/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+C:/Users/Lenovo/Desktop/LCD_Scrolling_v1/LCD_Scrolling_v1/build/Debug/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
